@@ -71,7 +71,7 @@ Naukri Job Scraper is a comprehensive Python-based web scraping application that
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/vikrant-project/naukri-job-scraper.git
+git clone https://github.com/vikrantproject/naukri-job-scraper.git
 cd naukri-job-scraper
 ```
 
@@ -333,7 +333,7 @@ pip install webdriver-manager
 **Name**: Vikrant Rana  
 **Profile**: BCA Aspirant  
 **Location**: Delhi, India  
-**GitHub**: [@vikrant-project](https://github.com/vikrant-project)  
+**GitHub**: [@vikrantproject](https://github.com/vikrantproject)  
 **Email**: vikrantranahome@gmail.com
 
 *Passionate about web scraping, automation, and building practical tools that solve real-world problems.*

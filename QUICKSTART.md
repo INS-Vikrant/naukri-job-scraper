@@ -4,7 +4,7 @@
 
 ### Step 1: Clone Repository
 ```bash
-git clone https://github.com/vikrant-project/naukri-job-scraper.git
+git clone https://github.com/vikrantproject/naukri-job-scraper.git
 cd naukri-job-scraper
 ```
 
@@ -74,4 +74,4 @@ app.run(debug=True, host='0.0.0.0', port=5001)
 ## Need Help?
 
 Email: vikrantranahome@gmail.com
-GitHub Issues: https://github.com/vikrant-project/naukri-job-scraper/issues
+GitHub Issues: https://github.com/vikrantproject/naukri-job-scraper/issues
